@@ -1,6 +1,6 @@
 # Aion Companion
 
-Локальный помощник для экономики Aion Legacy 1.2 под Windows. Автор: **Vaalhaza**. Связь: Discord `broooshka`.
+Локальный помощник для экономики Aion Legacy под Windows. Автор и Discord: **broooshka**.
 
 [Открыть выпуски](https://github.com/Vaalhaza1/Aion-Companion-Releases/releases)
 
@@ -20,4 +20,4 @@
 
 ## Перед установкой
 
-Это тестовый выпуск без обещаний дальнейшей поддержки. Windows x64, для интерфейса нужен Microsoft Edge WebView2 Runtime. OCR требует отдельно настроенную `AionVisionLab`, которой нет в установщике. Выгрузка сайта AionDB в этот выпуск не входит. Исходный код не публикуется.
+Это тестовый выпуск без обещаний дальнейшей поддержки. Windows x64, для интерфейса нужен Microsoft Edge WebView2 Runtime. OCR требует отдельно настроенную `AionVisionLab`, которой нет в установщике. Исходный код не публикуется.
